@@ -34,11 +34,21 @@
         </form>
 
         <p>Já possui cadastro?
-            <a href="/login">Faça login</a>
+            <a href="Login.html">Faça login</a>
         </p>
 
-        <a href="/">Voltar ao início</a>
+        <a href="index.html">Voltar ao início</a>
     </div>
+
+    <script>
+        if (window.location.protocol === "file:") {
+            const form = document.querySelector("form");
+            form.addEventListener("submit", event => {
+                event.preventDefault();
+                alert("O cadastro precisa do servidor Node.js. Abra o site pelo endereço do servidor para cadastrar.");
+            });
+        }
+    </script>
 
 </body>
 </html>

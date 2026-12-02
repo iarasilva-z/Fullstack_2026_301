@@ -214,14 +214,14 @@
                 <tr>
                     <td>Canvas</td>
                     <td>
-                        <a href="Canvas.html">Ver Projeto</a>
+                        <a href="canvas.html">Ver Projeto</a>
                     </td>
                 </tr>
 
                 <tr>
                     <td>Animação</td>
                     <td>
-                        <a href="Animation.html">Ver Projeto</a>
+                        <a href="animation.html">Ver Projeto</a>
                     </td>
                 </tr>
 
@@ -229,15 +229,22 @@
                     <tr>
                    <td>Get - Post - Template</td>
                    <td>
-                      <a href="http://localhost/login" target="_blank">Ver Projeto</a>
+                          <a href="Login.html" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
                    </td>
                 </tr>
 
                 <tr>
                  <td>Blog</td>
                   <td>
-                    <a href="http://localhost/blog" target="_blank">Ver Projeto</a>
+                        <a href="/blog" data-local-href="local-projects.html#blog" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
                  </td>
+                </tr>
+
+                <tr>
+                    <td>Carros</td>
+                    <td>
+                            <a href="/carros" data-local-href="local-projects.html#carros" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+                    </td>
                 </tr>
 
             </table>
@@ -287,6 +294,14 @@
         </section>
 
     </main>
+
+    <script>
+        if (window.location.protocol === "file:") {
+            document.querySelectorAll("[data-local-href]").forEach(link => {
+                link.href = link.dataset.localHref;
+            });
+        }
+    </script>
 
 </body>
 

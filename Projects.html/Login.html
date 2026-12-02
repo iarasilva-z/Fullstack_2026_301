@@ -27,11 +27,21 @@
         </form>
 
         <p>Ainda não possui cadastro?
-            <a href="/cadastra">Cadastre-se</a>
+            <a href="Cadastro.html">Cadastre-se</a>
         </p>
 
-        <a href="/">Voltar ao início</a>
+        <a href="index.html">Voltar ao início</a>
     </div>
+
+    <script>
+        if (window.location.protocol === "file:") {
+            const form = document.querySelector("form");
+            form.addEventListener("submit", event => {
+                event.preventDefault();
+                alert("O login precisa do servidor Node.js. Abra o site pelo endereço do servidor para entrar.");
+            });
+        }
+    </script>
 
 </body>
 </html>
